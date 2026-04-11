@@ -1,9 +1,9 @@
 // ==UserScript==
-// @name         Euiz tools
+// @name         qql02
 // @namespace    http://tampermonkey.net/
 // @version      2.0.0
-// @description  Get Discord token + enroll or claim quests easily — UI panel by Euiz Dev
-// @author       7xr
+// @description  Get Discord token + enroll or claim quests easily — UI panel by qql02 Dev
+// @author        qql02
 // @match         https://discord.com/*
 // @run-at       document-end
 // @grant        none
